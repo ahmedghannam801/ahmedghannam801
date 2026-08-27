@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Ahmed 👋
 
-<!--
-**ahmedghannam801/ahmedghannam801** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer | Data Analyst | AI Enthusiast
 
-Here are some ideas to get you started:
+I build modern web experiences, data-driven solutions, and practical digital products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Do
+
+- 🌐 Web Development
+- 📊 Data Analysis & Business Intelligence
+- 🤖 AI & Automation
+- 🎨 Interactive UI/UX
+- 🧩 Digital Platforms & Management Systems
+
+## 🛠️ Tech Stack
+
+HTML • CSS • JavaScript • Python • SQL • MySQL • Power BI • DAX • Git • GitHub
+
+## 📌 Featured Projects
+
+- EYE Gharbia Platform
+- LG Appliance Ecosystem
+- Interactive 3D Portfolio
+- Sales Performance Dashboard
+- HR Workflow Automation
+
+## 🌐 Portfolio
+
+[Visit my Portfolio](https://ahmed-ebrahim.vercel.app/)
+
+---
+
+### Let's build something useful.

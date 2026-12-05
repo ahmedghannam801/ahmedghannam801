@@ -13,7 +13,7 @@ I work where business problems meet data and AI: I analyse data (Power BI, SQL, 
 
 - Product, roadmap and launch: owned by me
 - Stack: React, TypeScript, Vite, Tailwind, Supabase (Auth + PostgreSQL), Google Gemini, Cloudflare Pages
-- Code: [`careerdev4ai`](https://github.com/ahmedghannam801/careerdev4ai) is the Aionvia repository (the repo name predates the rebrand)
+- Code: [`aionvia`](https://github.com/ahmedghannam801/aionvia) is the Aionvia repository
 - Live: [aionvia.pages.dev](https://aionvia.pages.dev)
 
 ---
@@ -41,7 +41,7 @@ I work where business problems meet data and AI: I analyse data (Power BI, SQL, 
 
 ## 📌 Selected projects
 
-- **[Aionvia](https://github.com/ahmedghannam801/careerdev4ai)**: career-guidance platform (founder project)
+- **[Aionvia](https://github.com/ahmedghannam801/aionvia)**: career-guidance platform (founder project)
 - **EYE Workflow Hub**: operations platform for a 200+ member youth organisation ([live](https://eye-gharbia.vercel.app/))
 - **[CareerPilot](https://github.com/ahmedghannam801/CareerPilot)**: earlier AI career workspace prototype that led to Aionvia
 

@@ -9,12 +9,12 @@ I work where business problems meet data and AI: I analyse data (Power BI, SQL, 
 
 ## 🚀 Featured: Aionvia
 
-**[Aionvia](https://aionvia.pages.dev)** is the career-guidance platform I founded and launched in 2026. It helps students, graduates and career starters pick a direction and build toward it: skills, roadmap, learning, projects, CV builder and templates, job search and interview practice in one free workspace.
+**[Aionvia](https://aionvia.site)** is the career-guidance platform I founded and launched in 2026. It helps students, graduates and career starters pick a direction and build toward it: skills, roadmap, learning, projects, CV builder and templates, job search and interview practice in one free workspace.
 
 - Product, roadmap and launch: owned by me
 - Stack: React, TypeScript, Vite, Tailwind, Supabase (Auth + PostgreSQL), Google Gemini, Cloudflare Pages
 - Code: [`aionvia`](https://github.com/ahmedghannam801/aionvia) is the Aionvia repository
-- Live: [aionvia.pages.dev](https://aionvia.pages.dev)
+- Live: [aionvia.site](https://aionvia.site)
 
 ---
 
@@ -50,6 +50,6 @@ I work where business problems meet data and AI: I analyse data (Power BI, SQL, 
 ## 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed_Ebrahim-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ahmed-ebrahim2/)
-[![Aionvia](https://img.shields.io/badge/Aionvia-aionvia.pages.dev-F97316?style=flat-square)](https://aionvia.pages.dev)
+[![Aionvia](https://img.shields.io/badge/Aionvia-aionvia.site-F97316?style=flat-square)](https://aionvia.site)
 [![Portfolio](https://img.shields.io/badge/Portfolio-ahmed--ebrahim.vercel.app-000?style=flat-square&logo=vercel)](https://ahmed-ebrahim.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-ahmedghannam801@gmail.com-D14836?style=flat-square&logo=gmail)](mailto:ahmedghannam801@gmail.com)

@@ -22,16 +22,16 @@
     <animate attributeName="opacity" values="1;0.35;1" dur="3.6s" repeatCount="indefinite"/>
   </circle>
   <text x="44" y="34.5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" letter-spacing="2.2" fill="#5d6b7d">DATA ANALYTICS</text>
-  <text x="28" y="84" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#e6edf3" letter-spacing="-0.4">Medicare billing, 2013-2024</text>
-  <text x="28" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9aa7b8">2.1M hospital-DRG records, $942bn of payments.</text>
-  <text x="28" y="140" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9aa7b8">Hospitals now bill 6.09x what Medicare pays.</text>
-  <rect x="28.0" y="154" width="56.3" height="23" rx="11.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="56.1" y="167.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#9aa7b8" text-anchor="middle">Python</text>
-<rect x="91.3" y="154" width="56.3" height="23" rx="11.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="119.4" y="167.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#9aa7b8" text-anchor="middle">DuckDB</text>
-<rect x="154.6" y="154" width="113.7" height="23" rx="11.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="211.4" y="167.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#9aa7b8" text-anchor="middle">SQL star schema</text>
-<rect x="275.3" y="154" width="69.0" height="23" rx="11.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="309.8" y="167.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#9aa7b8" text-anchor="middle">Power BI</text>
+  <text x="28" y="84" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e6edf3" letter-spacing="-0.5">Medicare billing, 2013-2024</text>
+  <text x="28" y="120" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#9aa7b8">2.1M hospital-DRG records, $942bn of payments.</text>
+  <text x="28" y="144" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#9aa7b8">Hospitals now bill 6.09x what Medicare pays.</text>
+  <rect x="28.0" y="156" width="61.8" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="58.9" y="170.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">Python</text>
+<rect x="97.8" y="156" width="61.8" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="128.6" y="170.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">DuckDB</text>
+<rect x="167.5" y="156" width="124.4" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="229.7" y="170.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">SQL star schema</text>
+<rect x="299.9" y="156" width="75.7" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="337.8" y="170.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">Power BI</text>
   <text x="532" y="202" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#f97316" text-anchor="end">read the report</text>
 </svg>

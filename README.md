@@ -44,6 +44,7 @@ Each project is a full pipeline, not a notebook: download, clean with Python and
 
 <p align="center">
   <a href="https://olist-delivery-analytics.surge.sh"><img src="assets/card-olist.svg" alt="Olist delivery and satisfaction" width="49%"></a>
+  <a href="https://github.com/ahmedghannam801/olist-delivery-analytics"><img src="assets/card-pipeline.svg" alt="How each project is built" width="49%"></a>
 </p>
 
 <p align="center">
@@ -61,6 +62,7 @@ Each project is a full pipeline, not a notebook: download, clean with Python and
 
 <p align="center">
   <a href="https://ahmed-ebrahim.vercel.app/"><img src="assets/card-portfolio.svg" alt="3D portfolio" width="49%"></a>
+  <a href="https://aionvia.site"><img src="assets/card-private.svg" alt="About the private Aionvia repository" width="49%"></a>
 </p>
 
 **EYE Workflow Hub** ([code](https://github.com/ahmedghannam801/eye-gharbia-platform), [live](https://eye-gharbia.vercel.app/)) is the operations platform I built and still maintain for EYE, a youth organisation with 200+ members. Tasks, attendance, meetings, reports, training and certificates, with four roles and row level security in Postgres.

@@ -19,19 +19,19 @@
   <rect x="0.5" y="0.5" width="1199" height="259" rx="18" fill="none" stroke="#1e2836"/>
   <rect x="36" y="0" width="520" height="3" fill="url(#fline)"/>
   <text x="40" y="52" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" letter-spacing="3" fill="#f97316">FOUNDER PROJECT · LIVE</text>
-  <text x="40" y="104" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#e6edf3" letter-spacing="-0.8">Aionvia</text>
-  <text x="40" y="136" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#9aa7b8">A free career-guidance platform for students and career starters: skills check,</text>
-  <text x="40" y="158" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#9aa7b8">roadmap, learning, CV builder, job search and interview practice in one place.</text>
-  <rect x="40.0" y="176" width="56.8" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="68.4" y="190.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">React</text>
-<rect x="105.8" y="176" width="91.6" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="151.6" y="190.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">TypeScript</text>
-<rect x="206.4" y="176" width="77.7" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="245.2" y="190.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">Supabase</text>
-<rect x="293.1" y="176" width="91.6" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="338.9" y="190.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">Gemini API</text>
-<rect x="393.7" y="176" width="91.6" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="439.5" y="190.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">Cloudflare</text>
+  <text x="40" y="104" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#e6edf3" letter-spacing="-1">Aionvia</text>
+  <text x="40" y="140" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="19" fill="#9aa7b8">A free career-guidance platform for students and career starters: skills check,</text>
+  <text x="40" y="166" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="19" fill="#9aa7b8">roadmap, learning, CV builder, job search and interview practice in one place.</text>
+  <rect x="40.0" y="190" width="61.7" height="25" rx="12.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="70.8" y="205.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa7b8" text-anchor="middle">React</text>
+<rect x="111.7" y="190" width="99.4" height="25" rx="12.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="161.4" y="205.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa7b8" text-anchor="middle">TypeScript</text>
+<rect x="221.1" y="190" width="84.3" height="25" rx="12.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="263.3" y="205.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa7b8" text-anchor="middle">Supabase</text>
+<rect x="315.4" y="190" width="99.4" height="25" rx="12.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="365.1" y="205.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa7b8" text-anchor="middle">Gemini API</text>
+<rect x="424.8" y="190" width="99.4" height="25" rx="12.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="474.5" y="205.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa7b8" text-anchor="middle">Cloudflare</text>
   <text x="1160" y="236" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" fill="#f97316" text-anchor="end">aionvia.site →</text>
   <g transform="translate(1030,118)" opacity="0.95">
     <circle cx="0" cy="0" r="76" fill="none" stroke="#f97316" stroke-opacity="0.38" stroke-width="1">

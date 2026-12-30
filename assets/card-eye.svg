@@ -22,16 +22,16 @@
     <animate attributeName="opacity" values="1;0.35;1" dur="3.6s" repeatCount="indefinite"/>
   </circle>
   <text x="44" y="34.5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" letter-spacing="2.2" fill="#5d6b7d">PRODUCT</text>
-  <text x="28" y="84" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="27" font-weight="700" fill="#e6edf3" letter-spacing="-0.4">EYE Workflow Hub</text>
-  <text x="28" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9aa7b8">Operations platform for a 200+ member org.</text>
-  <text x="28" y="140" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" fill="#9aa7b8">Tasks, attendance, reports, certificates, RLS.</text>
-  <rect x="28.0" y="154" width="49.9" height="23" rx="11.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="53.0" y="167.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#9aa7b8" text-anchor="middle">React</text>
-<rect x="84.9" y="154" width="81.8" height="23" rx="11.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="125.8" y="167.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#9aa7b8" text-anchor="middle">TypeScript</text>
-<rect x="173.7" y="154" width="69.0" height="23" rx="11.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="208.2" y="167.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#9aa7b8" text-anchor="middle">Supabase</text>
-<rect x="249.7" y="154" width="43.5" height="23" rx="11.5" fill="#151d29" stroke="#22303f" stroke-width="1"/>
-<text x="271.5" y="167.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11" fill="#9aa7b8" text-anchor="middle">Vite</text>
+  <text x="28" y="84" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="700" fill="#e6edf3" letter-spacing="-0.5">EYE Workflow Hub</text>
+  <text x="28" y="120" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#9aa7b8">Operations platform for a 200+ member org.</text>
+  <text x="28" y="144" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#9aa7b8">Tasks, attendance, reports, certificates, RLS.</text>
+  <rect x="28.0" y="156" width="54.8" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="55.4" y="170.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">React</text>
+<rect x="90.8" y="156" width="89.6" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="135.6" y="170.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">TypeScript</text>
+<rect x="188.4" y="156" width="75.7" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="226.2" y="170.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">Supabase</text>
+<rect x="272.1" y="156" width="47.8" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="296.0" y="170.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">Vite</text>
   <text x="532" y="202" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#f97316" text-anchor="end">visit the site</text>
 </svg>

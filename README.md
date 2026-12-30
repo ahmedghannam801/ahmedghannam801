@@ -1,55 +1,105 @@
-# Hi, I'm Ahmed Ebrahim 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Ahmed Ebrahim, data analytics and AI for business" width="100%">
+</p>
 
-**Business Information Systems student combining business knowledge, data analysis, AI and practical product building.**
-Based in Tanta, Egypt 🇪🇬 · Kafr El-Sheikh University, BIS (2024-2028) · Founder of Aionvia
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmed-ebrahim2"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ahmed%20Ebrahim-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://aionvia.site"><img alt="Aionvia" src="https://img.shields.io/badge/Aionvia-aionvia.site-F97316?style=flat-square"></a>
+  <a href="https://ahmed-ebrahim.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-3D-000000?style=flat-square&logo=vercel&logoColor=white"></a>
+  <a href="mailto:ahmedghannam801@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-ahmedghannam801@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
 
-I work where business problems meet data and AI: I analyse data (Power BI, SQL, Python), apply AI to real business workflows, and build the web products that put them to use. I am a student and an early-career builder, not a senior engineer. The code here is what I have shipped and learned from.
+I'm a Business Information Systems student in Tanta, Egypt (class of 2028). My work sits in one place: reading data until it says something a person can act on, then building the product that puts that answer in front of them.
 
----
-
-## 🚀 Featured: Aionvia
-
-**[Aionvia](https://aionvia.site)** is the career-guidance platform I founded and launched in 2026. It helps students, graduates and career starters pick a direction and build toward it: skills, roadmap, learning, projects, CV builder and templates, job search and interview practice in one free workspace.
-
-- Product, roadmap and launch: owned by me
-- Stack: React, TypeScript, Vite, Tailwind, Supabase (Auth + PostgreSQL), Google Gemini, Cloudflare Pages
-- Code: [`aionvia`](https://github.com/ahmedghannam801/aionvia) is the Aionvia repository
-- Live: [aionvia.site](https://aionvia.site)
+Right now I'm doing three things. Co-founding **[Aionvia](https://aionvia.site)**, a free career-guidance platform for students and career starters. Building data analytics projects end to end, from a raw public dataset to a written report and a Power BI model. And taking freelance work in data analysis, Power BI dashboards and ATS-safe CVs.
 
 ---
 
-## 🧭 What I do
+## Featured: Aionvia
 
-| Area | What it looks like in practice |
-| --- | --- |
-| **Business & operations** | Head of Human Resources Management at EYE (volunteer): recruitment pipelines and a data-driven process that eliminated 40% of manual HR follow-up across 3 recruitment cycles |
-| **Data analysis** | Power BI dashboards (DAX, customer segmentation), SQL, Python (Pandas) |
-| **AI for business** | Prompt engineering, Gemini API features, AI for Business training at NTI and ITIDA (120 hours, 87.5%) |
-| **Product & web** | React, TypeScript, Supabase, small SaaS-style products built end to end with AI-assisted ("vibe") coding and my own product decisions |
+<p align="center">
+  <a href="https://aionvia.site"><img src="assets/aionvia.svg" alt="Aionvia, free career guidance platform" width="100%"></a>
+</p>
 
----
+Aionvia started from a simple problem: people pick a career direction by guessing. It gives them a skills check, a roadmap, learning resources, a CV builder with ATS-safe templates, job search and interview practice, in Arabic and English, free.
 
-## 🛠️ Tools I use
-
-- **Data & BI:** Power BI, DAX, SQL, Python (Pandas)
-- **AI:** Google Gemini API, prompt engineering, business automation
-- **Web:** React, TypeScript, JavaScript, Tailwind CSS, Vite, HTML/CSS
-- **Backend & data:** Supabase (PostgreSQL, Auth, Row Level Security)
-- **Testing & delivery:** Playwright, Cloudflare Pages, Vercel, GitHub Actions
+I own the product and the UI, I set the roadmap, and I write the front end with an AI coding tool while making the product decisions myself. The team is three people. Stack: React, TypeScript, Vite, Tailwind, Supabase (Postgres, Auth, row level security), Gemini with fallback providers, Cloudflare Pages.
 
 ---
 
-## 📌 Selected projects
+## Data analytics: three datasets, same pipeline
 
-- **[Aionvia](https://github.com/ahmedghannam801/aionvia)**: career-guidance platform (founder project)
-- **EYE Workflow Hub**: operations platform for a 200+ member youth organisation ([live](https://eye-gharbia.vercel.app/))
-- **[CareerPilot](https://github.com/ahmedghannam801/CareerPilot)**: earlier AI career workspace prototype that led to Aionvia
+Each project is a full pipeline, not a notebook: download, clean with Python and Pandas, build a SQL star schema in DuckDB, run documented queries, export the results, render a two-page report, and generate a Power BI template that rebuilds the same model. Every number in the write-ups comes from those queries. Every project also lists what it cannot say.
+
+<p align="center">
+  <a href="https://cms-medicare-drg.surge.sh"><img src="assets/card-cms.svg" alt="Medicare inpatient billing, 2013-2024" width="49%"></a>
+  <a href="https://lending-club-credit-risk.surge.sh"><img src="assets/card-lending-club.svg" alt="Lending Club credit risk, 2016-2018" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ahmedghannam801/cms-medicare-drg"><b>cms-medicare-drg</b></a> · <a href="https://cms-medicare-drg.surge.sh">live report</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/ahmedghannam801/lending-club-credit-risk"><b>lending-club-credit-risk</b></a> · <a href="https://lending-club-credit-risk.surge.sh">live report</a>
+</p>
+
+<p align="center">
+  <a href="https://olist-delivery-analytics.surge.sh"><img src="assets/card-olist.svg" alt="Olist delivery and satisfaction" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ahmedghannam801/olist-delivery-analytics"><b>olist-delivery-analytics</b></a> · <a href="https://olist-delivery-analytics.surge.sh">live report</a>
+</p>
 
 ---
 
-## 📫 Connect
+## Products and web
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed_Ebrahim-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ahmed-ebrahim2/)
-[![Aionvia](https://img.shields.io/badge/Aionvia-aionvia.site-F97316?style=flat-square)](https://aionvia.site)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ahmed--ebrahim.vercel.app-000?style=flat-square&logo=vercel)](https://ahmed-ebrahim.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-ahmedghannam801@gmail.com-D14836?style=flat-square&logo=gmail)](mailto:ahmedghannam801@gmail.com)
+<p align="center">
+  <a href="https://eye-gharbia.vercel.app/"><img src="assets/card-eye.svg" alt="EYE Workflow Hub" width="49%"></a>
+  <a href="https://github.com/ahmedghannam801/CareerPilot"><img src="assets/card-careerpilot.svg" alt="CareerPilot" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://ahmed-ebrahim.vercel.app/"><img src="assets/card-portfolio.svg" alt="3D portfolio" width="49%"></a>
+</p>
+
+**EYE Workflow Hub** ([code](https://github.com/ahmedghannam801/eye-gharbia-platform), [live](https://eye-gharbia.vercel.app/)) is the operations platform I built and still maintain for EYE, a youth organisation with 200+ members. Tasks, attendance, meetings, reports, training and certificates, with four roles and row level security in Postgres.
+
+**CareerPilot** ([code](https://github.com/ahmedghannam801/CareerPilot)) is the AI career workspace I built before Aionvia: an ATS resume engine, live job feeds, an interview simulator and application tracking. Aionvia is the version of that idea built properly.
+
+**The 3D portfolio** ([code](https://github.com/ahmedghannam801/ahmed-portfolio), [live](https://ahmed-ebrahim.vercel.app/)) is a scroll-driven site I designed and shipped myself, with the projects, the methodology and the certificates on it.
+
+---
+
+## What I work with
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
+  <img alt="DAX" src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black">
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white">
+</p>
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
+</p>
+
+I came to data from the business side. I spent two years running recruitment and HR operations, which is where I learned that a report nobody reads is worth nothing. Then I took the NTI and ITIDA AI for Business programme (120 hours, 87.5%) and started building the dashboards and the tools myself.
+
+---
+
+## Elsewhere
+
+- LinkedIn: [in/ahmed-ebrahim2](https://www.linkedin.com/in/ahmed-ebrahim2)
+- Aionvia: [aionvia.site](https://aionvia.site) · [company page](https://www.linkedin.com/company/aionvia/)
+- Email: [ahmedghannam801@gmail.com](mailto:ahmedghannam801@gmail.com)
+
+<sub>I'm a student and an early-career builder, not a senior engineer. Everything in these repositories is work I did, on real data, and the READMEs say where each project stops being able to prove something.</sub>

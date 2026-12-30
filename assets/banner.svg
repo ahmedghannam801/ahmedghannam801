@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Ahmed Ebrahim - data analytics, AI for business, product building">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06090d"/>
+      <stop offset="0.55" stop-color="#0a1018"/>
+      <stop offset="1" stop-color="#0e1520"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.18" cy="0.15" r="0.75">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.92" cy="0.9" r="0.7">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="barGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fb923c" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.42" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#fb923c"/>
+      <stop offset="0.58" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+      <animate attributeName="x1" values="-0.6;1" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-0.1;1.5" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#f97316" stop-opacity="1"/>
+      <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+      <animate attributeName="x1" values="-1;1" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-0.6;1.4" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#glowA)">
+    <animate attributeName="opacity" values="0.85;1;0.8;1;0.85" dur="11s" repeatCount="indefinite"/>
+  </rect>
+  <rect width="1200" height="340" rx="18" fill="url(#glowB)"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#1e2836"/>
+
+  <g opacity="0.55">
+    <circle cx="1000" cy="190" r="150" fill="none" stroke="#f97316" stroke-width="1" opacity="0.5"><animate attributeName="r" values="150;164;150" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0.08;0.5" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="1000" cy="160" r="110" fill="none" stroke="#f97316" stroke-width="1" opacity="0.35"><animate attributeName="r" values="110;124;110" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.35;0.08;0.35" dur="7s" repeatCount="indefinite"/></circle>
+  </g>
+  <g>
+    <rect x="872" y="204" width="14" height="46" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="46;29;50;37;46" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="204;221;200;213;204" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+    <rect x="896" y="172" width="14" height="78" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="78;48;84;62;78" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="172;202;166;188;172" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+    <rect x="920" y="190" width="14" height="60" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="60;37;65;48;60" dur="4.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="190;213;185;202;190" dur="4.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+    <rect x="944" y="146" width="14" height="104" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="104;64;112;83;104" dur="5.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="146;186;138;167;146" dur="5.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+    <rect x="968" y="178" width="14" height="72" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="72;45;78;58;72" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="178;205;172;192;178" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+    <rect x="992" y="120" width="14" height="130" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="130;81;140;104;130" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="120;169;110;146;120" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+    <rect x="1016" y="162" width="14" height="88" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="88;55;95;70;88" dur="4.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="162;195;155;180;162" dur="4.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+    <rect x="1040" y="100" width="14" height="150" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="150;93;162;120;150" dur="5.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="100;157;88;130;100" dur="5.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+    <rect x="1064" y="154" width="14" height="96" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="96;60;104;77;96" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="154;190;146;173;154" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+    <rect x="1088" y="132" width="14" height="118" rx="3" fill="url(#barGrad)" opacity="0.9"><animate attributeName="height" values="118;73;127;94;118" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/><animate attributeName="y" values="132;177;123;156;132" dur="3.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/></rect>
+  </g>
+  <rect x="872" y="252" width="238" height="2" rx="1" fill="#f97316" opacity="0.35"/>
+
+  <text x="64" y="92" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="13" letter-spacing="3.4" fill="#f97316">DATA · AI · PRODUCT</text>
+  <text x="62" y="168" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="62" font-weight="700" fill="url(#nameGrad)" letter-spacing="-1.2">Ahmed Ebrahim</text>
+  <text x="64" y="199" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18.5" fill="#9aa7b8">Business Information Systems student. I turn messy data into decisions,</text>
+  <text x="64" y="224" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18.5" fill="#9aa7b8">then build the product that uses them.</text>
+
+  <rect x="64.0" y="248" width="103.5" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="115.8" y="262.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">Tanta, Egypt</text>
+<rect x="175.5" y="248" width="152.2" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="251.6" y="262.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">BIS · class of 2028</text>
+<rect x="335.8" y="248" width="159.2" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="415.4" y="262.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">Co-Founder @ Aionvia</text>
+<rect x="503.0" y="248" width="194.0" height="24" rx="12.0" fill="#151d29" stroke="#22303f" stroke-width="1"/>
+<text x="600.0" y="262.6" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#9aa7b8" text-anchor="middle">NTI &amp; ITIDA certified</text>
+
+  <rect x="64" y="304" width="1072" height="1" fill="#1e2836"/>
+  <rect x="64" y="304" width="180" height="1" fill="url(#sweep)"/>
+  <text x="64" y="326" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#5d6b7d">github.com/ahmedghannam801</text>
+  <text x="1136" y="326" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#5d6b7d" text-anchor="end">EST. 2026 · CAIRO</text>
+</svg>

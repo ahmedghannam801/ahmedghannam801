@@ -32,22 +32,22 @@ I own the product and the UI, I set the roadmap, and I write the front end with 
 Each project is a full pipeline, not a notebook: download, clean with Python and Pandas, build a SQL star schema in DuckDB, run documented queries, export the results, render a two-page report, and generate a Power BI template that rebuilds the same model. The screenshot on each line is the live site itself.
 
 <p align="center">
-  <a href="https://cms-medicare-drg.surge.sh"><img src="assets/shot-cms.png" alt="Medicare inpatient billing, live report" width="49%"></a>
+  <a href="https://cms-medicare-drg.surge.sh"><img src="assets/shot-cms.jpg" alt="Medicare inpatient billing, live report" width="49%"></a>
   <a href="https://cms-medicare-drg.surge.sh"><img src="assets/card-cms.svg" alt="Medicare inpatient billing, 2013-2024" width="49%"></a>
 </p>
 
 <p align="center">
-  <a href="https://lending-club-credit-risk.surge.sh"><img src="assets/shot-lending.png" alt="Lending Club credit risk, live report" width="49%"></a>
+  <a href="https://lending-club-credit-risk.surge.sh"><img src="assets/shot-lending.jpg" alt="Lending Club credit risk, live report" width="49%"></a>
   <a href="https://lending-club-credit-risk.surge.sh"><img src="assets/card-lending-club.svg" alt="Lending Club credit risk, 2016-2018" width="49%"></a>
 </p>
 
 <p align="center">
-  <a href="https://olist-delivery-analytics.surge.sh"><img src="assets/shot-olist.png" alt="Olist delivery and satisfaction, live report" width="49%"></a>
+  <a href="https://olist-delivery-analytics.surge.sh"><img src="assets/shot-olist.jpg" alt="Olist delivery and satisfaction, live report" width="49%"></a>
   <a href="https://olist-delivery-analytics.surge.sh"><img src="assets/card-olist.svg" alt="Olist delivery and satisfaction" width="49%"></a>
 </p>
 
 <p align="center">
-  <a href="https://rag-eu-ai-act.surge.sh"><img src="assets/shot-rag.png" alt="RAG over the EU AI Act, evaluation results" width="49%"></a>
+  <a href="https://rag-eu-ai-act.surge.sh"><img src="assets/shot-rag.jpg" alt="RAG over the EU AI Act, evaluation results" width="49%"></a>
   <a href="https://rag-eu-ai-act.surge.sh"><img src="assets/card-rag.svg" alt="RAG over the EU AI Act and the NIST AI framework" width="49%"></a>
 </p>
 
